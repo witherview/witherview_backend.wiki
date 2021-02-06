@@ -1,1 +1,2 @@
-Welcome to the witherview_backend wiki!
+### ✍️ 위더뷰 
+백엔드 `회의록` 및 `작업내역`들을 기록합니다~!
